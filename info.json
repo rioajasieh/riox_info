@@ -1,7 +1,7 @@
 {
   "versi": 2,
   "nama": "1.0",
-  "wajib": false,
+  "wajib": true,
   "catatan": "Menu floating baru\nPerbaikan bug",
   "link": "https://github.com/rioajasieh/riox_info/releases",
   "perbaikan": false,
