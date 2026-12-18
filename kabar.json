@@ -1,0 +1,24 @@
+{
+  "kabar": [
+    {
+      "id": "k2",
+      "label": "UPDATE",
+      "tanggal": "19 Des 2026",
+      "judul": "RioX Boost V3 sudah rilis!",
+      "isi": "Ada Rekap sesi main, Laporan mingguan, Agenda main, Profil & lencana, Tema warna, dan Tes internet. Update sekarang lewat link resmi.",
+      "gambar": "",
+      "link": "https://github.com/rioajasieh/riox_info/releases",
+      "tombol": "Unduh V3"
+    },
+    {
+      "id": "k1",
+      "label": "INFO",
+      "tanggal": "19 Des 2026",
+      "judul": "Hanya unduh dari link resmi",
+      "isi": "RioX Boost asli hanya dibagikan lewat channel WhatsApp RioModz dan GitHub. Hati-hati dengan versi yang sudah diubah orang lain.",
+      "gambar": "",
+      "link": "https://whatsapp.com/channel/0029Vb7MbJJIt5s0IkTbOT0F",
+      "tombol": "Buka channel"
+    }
+  ]
+}
