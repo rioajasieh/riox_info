@@ -1,8 +1,8 @@
 {
-  "versi": 2,
-  "nama": "2.0",
+  "versi": 3,
+  "nama": "3.0",
   "wajib": true,
-  "catatan": "Menu floating baru\nPerbaikan bug",
+  "catatan": "Menu floating baru\ntambahan beberapa fitur",
   "link": "https://github.com/rioajasieh/riox_info/releases",
   "perbaikan": false,
   "pesan_perbaikan": "Kami sedang memperbaiki aplikasi. Coba lagi nanti, ya.",
