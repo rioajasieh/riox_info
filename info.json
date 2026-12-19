@@ -1,7 +1,7 @@
 {
   "versi": 4,
   "nama": "4.0",
-  "wajib": false,
+  "wajib": true,
   "catatan": "Event 24 Jam: pertama yang mencapai 24 jam main lewat RioX menang saldo e-wallet\nLogin Google (opsional)\nNavigasi bawah HOME, FITUR, PROFIL\nCek siap main, Monitor cas, Pintasan game\nMenu floating baru\nWidget dan Quick Tile",
   "link": "https://github.com/rioajasieh/riox_info/releases",
   "perbaikan": false,
