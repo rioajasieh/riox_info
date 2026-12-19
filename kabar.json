@@ -1,6 +1,16 @@
 {
   "kabar": [
     {
+      "id": "k3",
+      "label": "UPDATE",
+      "tanggal": "19 Des 2026",
+      "judul": "RioX Boost V4 sudah rilis!",
+      "isi": "Ada Event 24 Jam, Login Google (opsional), navigasi bawah HOME-FITUR-PROFIL, Cek siap main, Monitor cas, Pintasan game, menu floating baru, widget dan Quick Tile. Update sekarang lewat link resmi.",
+      "gambar": "",
+      "link": "https://github.com/rioajasieh/riox_info/releases",
+      "tombol": "Unduh V4"
+    },
+    {
       "id": "k2",
       "label": "UPDATE",
       "tanggal": "19 Des 2026",
