@@ -1,8 +1,8 @@
 {
-  "versi": 17,
-  "nama": "1.9.6",
-  "wajib": false,
-  "catatan": "Penalti bisa dikontrol sendiri\nGaji pemain ga mahal lagi, bebas asal ga lebih dari uang klub\nWonderkid ga gampang kabur\nRating 90+ pakai bintang biru\nFix keluar sendiri pas pilih negara\nServer lebih hemat, ga gampang penuh",
+  "versi": 20,
+  "nama": "2.0.0",
+  "wajib": true,
+  "catatan": "Ini 2.0.0 yang udah dibikin ringan, pasang ulang ya\nGame jauh lebih ringan\nFix game keluar sendiri\nFoto pemain 10.000 lebih, logo klub 1.800 lebih\nBuka daftar pemain ga macet lagi",
   "link": "https://chat.whatsapp.com/DR9tOfagwPcAISCu3eS5Y2?s=cl&p=a&iam=2",
   "perbaikan": false,
   "pesan_perbaikan": "Game lagi diperbaiki sebentar. Coba lagi nanti, ya.",
