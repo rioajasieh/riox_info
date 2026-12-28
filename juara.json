@@ -1,11 +1,13 @@
 {
-  "versi": 30,
-  "nama": "2.5.0",
+  "versi": 35,
+  "nama": "2.6.0",
   "wajib": true,
-  "catatan": "UPDATE DULU PLER",
+  "catatan": "UPDATE DULU KONTOL",
   "link": "https://chat.whatsapp.com/DR9tOfagwPcAISCu3eS5Y2?s=cl&p=a&iam=2",
+  "apk": "",
   "perbaikan": false,
   "pesan_perbaikan": "Game lagi diperbaiki sebentar. Coba lagi nanti, ya.",
+  "kurs": 19700,
   "id_info": 0,
   "info": ""
 }
